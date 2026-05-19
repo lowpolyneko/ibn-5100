@@ -8,6 +8,7 @@
       withVencord = true;
     })
     firefox-bin
+    kubernetes-helm
     htop
     keepassxc
     keka
