@@ -4,9 +4,6 @@
   environment.systemPackages = with pkgs; [
     basedpyright
     direnv
-    (discord.override {
-      withVencord = true;
-    })
     firefox-bin
     kubernetes-helm
     htop
@@ -40,6 +37,7 @@
     ];
     casks = [
       "deskflow"
+      "discord"
       "displaylink"
       "proton-mail-bridge"
       "slack"
