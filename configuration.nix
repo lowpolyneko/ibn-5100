@@ -24,7 +24,9 @@
     lf
     mpv
     neovim
+    nodejs
     obsidian
+    pi-coding-agent
     podman
     podman-compose
     ripgrep
