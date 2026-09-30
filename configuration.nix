@@ -31,7 +31,6 @@
     podman-compose
     ripgrep
     ruff
-    sioyek
     spotify
     sqlitebrowser
     syncthing-macos
