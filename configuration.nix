@@ -15,6 +15,7 @@
     basedpyright
     direnv
     firefox-bin
+    herdr
     kubernetes-helm
     htop
     keepassxc
