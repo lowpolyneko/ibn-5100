@@ -34,6 +34,7 @@
     spotify
     sqlitebrowser
     syncthing-macos
+    tailscale-gui
     tmux
     uv
     yt-dlp
