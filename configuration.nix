@@ -15,6 +15,7 @@
     basedpyright
     direnv
     firefox-bin
+    herdr-core
     herdr-desktop
     kubernetes-helm
     htop
