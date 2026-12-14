@@ -1,4 +1,18 @@
-{ inputs, pkgs, ... }: {
+{ config, pkgs, ... }:
+let
+  sources = import ./npins;
+in
+{
+  # Keep rebuilds on the same pins after activation.
+  environment.darwinConfig = toString ./configuration.nix;
+  nix.nixPath = [
+    { darwin-config = config.environment.darwinConfig; }
+    { darwin = sources.nix-darwin; }
+    { nixpkgs = sources.nixpkgs; }
+  ];
+
+  # Preserve the nix-darwin revision now that it is not a flake input.
+  system.darwinRevision = sources.nix-darwin.revision;
   nixpkgs.overlays = [ (final: prev: {
     inherit (prev.lixPackageSets.stable)
       nixpkgs-review
@@ -28,6 +42,7 @@
     neovim
     nodejs
     obsidian
+    npins
     pi-coding-agent
     podman
     podman-compose
@@ -69,9 +84,6 @@
 
   # Necessary for using flakes on this system.
   nix.settings.experimental-features = "nix-command flakes";
-
-  # Set Git commit hash for darwin-version.
-  system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null;
 
   # Used for backwards compatibility, please read the changelog before changing.
   # $ darwin-rebuild changelog

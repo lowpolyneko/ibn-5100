@@ -1,0 +1,31 @@
+{
+  "pins": {
+    "nix-darwin": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "nix-darwin",
+        "repo": "nix-darwin"
+      },
+      "branch": "master",
+      "submodules": false,
+      "revision": "6aeca6d08f214472307be8f701f398307e2d0567",
+      "url": "https://github.com/nix-darwin/nix-darwin/archive/6aeca6d08f214472307be8f701f398307e2d0567.tar.gz",
+      "hash": "sha256-XcOK2DSuA0mAGNEpVyW9cffzc0SqEN7YtWn+FU0zV3A="
+    },
+    "nixpkgs": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "NixOS",
+        "repo": "nixpkgs"
+      },
+      "branch": "nixpkgs-unstable",
+      "submodules": false,
+      "revision": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
+      "url": "https://github.com/NixOS/nixpkgs/archive/9215894a320ddc5c43b6bae70a5aee66b7fe061a.tar.gz",
+      "hash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI="
+    }
+  },
+  "version": 8
+}
