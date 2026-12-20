@@ -43,7 +43,7 @@ in
     nodejs
     obsidian
     npins
-    pi-coding-agent
+    omp
     podman
     podman-compose
     ripgrep
