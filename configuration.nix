@@ -40,7 +40,7 @@ in
     nodejs
     obsidian
     npins
-    omp
+    pi-coding-agent
     podman
     podman-compose
     ripgrep
