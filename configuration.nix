@@ -28,7 +28,6 @@ in
   environment.systemPackages = with pkgs; [
     basedpyright
     direnv
-    firefox-bin
     herdr-core
     herdr-desktop
     kubernetes-helm
@@ -69,6 +68,7 @@ in
       "discord"
       "displaylink"
       "proton-mail-bridge"
+      "firefox"
       "slack"
       "tunnelblick"
       "ungoogled-chromium"
