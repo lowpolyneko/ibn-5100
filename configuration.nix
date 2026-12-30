@@ -28,8 +28,6 @@ in
   environment.systemPackages = with pkgs; [
     basedpyright
     direnv
-    herdr-core
-    herdr-desktop
     kubernetes-helm
     htop
     keepassxc
