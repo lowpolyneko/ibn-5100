@@ -52,7 +52,6 @@ in
     tmux
     uv
     yt-dlp
-    wezterm
   ];
 
   # Homebrew packages.
