@@ -64,6 +64,7 @@ in
       "deskflow/tap"
     ];
     casks = [
+      "rex-app@snapshot"
       "deskflow"
       "discord"
       "displaylink"
