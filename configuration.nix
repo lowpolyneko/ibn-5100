@@ -54,6 +54,10 @@ in
     yt-dlp
   ];
 
+  fonts.packages = [
+    pkgs.jetbrains-mono
+  ];
+
   # Homebrew packages.
   homebrew = {
     enable = true;
